@@ -97,3 +97,6 @@ PHIEN BAN 5.20 - GPS DIEN THOAI VA DONG BO LO TRINH QUA SUPABASE
 - Trang thai GPS chi gui toa do, do chinh xac va thoi gian. Khong gui ten, so dien thoai hay danh ba.
 - GPS la du lieu vi tri nhay cam. Chi chia se QR voi dien thoai cua ban; co the dung nut tam dung tren dien thoai. De xoa lich su, xoa cac dong trong bang vsl_route_points trong Supabase.
 - GIOI HAN QUAN TRONG: Trinh duyet tren dien thoai co the tam dung GPS khi khoa man hinh, chuyen app hoac he dieu hanh tiet kiem pin. Muon theo doi lien tuc khi chay nen can ung dung di dong native.
+
+
+CAP NHAT v5.21: Bo sung ban do OpenStreetMap (Leaflet), ve duong di GPS, danh dau diem bat dau/ket thuc va tach cac chang khi cach nhau tren 30 phut. Ban do can Internet de tai cac tile OSM.
