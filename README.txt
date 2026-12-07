@@ -83,3 +83,17 @@ PHIEN BAN 5.18 - LICH BONG DA
 - Theo doi lich thi dau va ty so truc tiep cac giai: Ngoai hang Anh, Champions League, La Liga, Serie A, Bundesliga, Ligue 1, V-League va cac tran doi tuyen Viet Nam khi co lich.
 - Du lieu duoc tai tu VsisLiveScore; co lien ket du phong VietNamNet. Neu nha cung cap chan nhung iframe, bam Mo lich day du de xem tren trinh duyet.
 - Can ket noi Internet.
+
+PHIEN BAN 5.20 - GPS DIEN THOAI VA DONG BO LO TRINH QUA SUPABASE
+- Them muc LO TRINH GPS tren menu may tinh.
+- Dien thoai quet QR de ghep noi voi may tinh; ma ghep noi dung mot lan va het han sau 10 phut.
+- Dien thoai gui diem GPS len Supabase; may tinh tai danh sach diem va mo tuyen duong tren Google Maps.
+- CAN CAU HINH SUPABASE TRUOC KHI DUNG:
+  1. Vao Supabase > Authentication > Providers (hoac Sign In / Providers), bat Anonymous sign-ins.
+  2. Vao SQL Editor > New query, mo tep supabase_gps_setup.sql trong goi nay, dan toan bo noi dung va bam Run.
+  3. Tren GitHub, upload de len cac tep trong thu muc VIET_SMART_LIFE, bao gom index.html, phone.html, README.txt va tep SQL; giu nguyen thu muc assets.
+  4. Mo lai GitHub Pages, vao LO TRINH GPS tren may tinh, bam Ket noi / kiem tra, sau do Tao ma QR.
+  5. Dung dien thoai quet QR, cho phep vi tri, bam BAT DAU GHI GPS. Giu trang mo trong khi di chuyen.
+- Trang thai GPS chi gui toa do, do chinh xac va thoi gian. Khong gui ten, so dien thoai hay danh ba.
+- GPS la du lieu vi tri nhay cam. Chi chia se QR voi dien thoai cua ban; co the dung nut tam dung tren dien thoai. De xoa lich su, xoa cac dong trong bang vsl_route_points trong Supabase.
+- GIOI HAN QUAN TRONG: Trinh duyet tren dien thoai co the tam dung GPS khi khoa man hinh, chuyen app hoac he dieu hanh tiet kiem pin. Muon theo doi lien tuc khi chay nen can ung dung di dong native.
