@@ -108,3 +108,7 @@ CAP NHAT GPS NHIEU DIEN THOAI - v5.22
 - De cap nhat, chay lai TOAN BO file supabase_gps_setup.sql trong Supabase SQL Editor (cac lenh da duoc viet de chay lai an toan), sau do upload de len cac file trong thu muc VIET_SMART_LIFE len GitHub.
 - Tren dien thoai, sau khi quet QR, nhap ten thiet bi neu muon.
 - Moi nguoi dung phai dong y chia se vi tri va cap quyen GPS. Trang web can duoc mo de ghi; trinh duyet co the dung GPS khi chay nen/khoa man hinh.
+
+
+PHIEN BAN 5.23 - DOI TEN DIEN THOAI
+Trong muc LO TRINH > Thiet bi da ghep noi, bam nut Doi ten ben canh tung dien thoai, nhap ten de nhan biet (toi da 40 ky tu), roi luu. Ten moi se duoc cap nhat tren Supabase va dung trong bo loc, lich su va ban do. Khong can ghep noi lai dien thoai.
