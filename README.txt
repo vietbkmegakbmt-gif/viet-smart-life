@@ -112,3 +112,16 @@ CAP NHAT GPS NHIEU DIEN THOAI - v5.22
 
 PHIEN BAN 5.23 - DOI TEN DIEN THOAI
 Trong muc LO TRINH > Thiet bi da ghep noi, bam nut Doi ten ben canh tung dien thoai, nhap ten de nhan biet (toi da 40 ky tu), roi luu. Ten moi se duoc cap nhat tren Supabase va dung trong bo loc, lich su va ban do. Khong can ghep noi lai dien thoai.
+
+
+VIET SMART LIFE 5.24 WEB – DONG BO DU LIEU
+========================================
+- Mo index.html tren hosting HTTPS (vi du GitHub Pages), khong mo truc tiep bang file://.
+- Bang public.vsl_user_sync duoc tao boi tep supabase_v524_sync_setup.sql.
+- O goc phai ben duoi co khung Dang nhap/Dong bo. Chi email vietbk.mega.kbmt@gmail.com duoc phep su dung theo policy SQL.
+- De nhan MA OTP thay vi magic link: vao Supabase Dashboard > Authentication > Email Templates > Confirm signup (va Magic Link neu co), sua noi dung email de hien thi {{ .Token }}. Kiem tra Email provider da bat.
+- Neu dung GitHub Pages, vao Authentication > URL Configuration, them URL GitHub Pages cua ung dung vao Site URL va Redirect URLs.
+- Dang nhap, nhan ma trong email, nhap ma vao ung dung. Lan dau se tao goi dong bo tu localStorage hien co; lan sau se gop du lieu tu may chu va trinh duyet.
+- LUU Y: ban 5.24 giai doan nay dong bo localStorage. Anh, tep, tai lieu va cac kho IndexedDB van nam tren tung trinh duyet; chua dong bo len may chu. Can giu ban sao luu rieng truoc khi doi may.
+- Kho tai khoan da ma hoa duoc dong bo o dang ciphertext; khong dong bo mat khau chu. Khong dua service_role key vao trinh duyet.
+- Neu khung bao loi RLS, hay kiem tra da chay SQL va email OTP da xac thuc dung tai khoan chua.
