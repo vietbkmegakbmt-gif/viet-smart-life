@@ -100,3 +100,11 @@ PHIEN BAN 5.20 - GPS DIEN THOAI VA DONG BO LO TRINH QUA SUPABASE
 
 
 CAP NHAT v5.21: Bo sung ban do OpenStreetMap (Leaflet), ve duong di GPS, danh dau diem bat dau/ket thuc va tach cac chang khi cach nhau tren 30 phut. Ban do can Internet de tai cac tile OSM.
+
+
+CAP NHAT GPS NHIEU DIEN THOAI - v5.22
+- Ho tro toi da 5 dien thoai ghep noi dong thoi cho moi tai khoan. Gioi han duoc kiem tra o Supabase, khong chi o giao dien.
+- Moi dien thoai dat ten rieng; ban do dung mau khac nhau va loc theo tung dien thoai.
+- De cap nhat, chay lai TOAN BO file supabase_gps_setup.sql trong Supabase SQL Editor (cac lenh da duoc viet de chay lai an toan), sau do upload de len cac file trong thu muc VIET_SMART_LIFE len GitHub.
+- Tren dien thoai, sau khi quet QR, nhap ten thiet bi neu muon.
+- Moi nguoi dung phai dong y chia se vi tri va cap quyen GPS. Trang web can duoc mo de ghi; trinh duyet co the dung GPS khi chay nen/khoa man hinh.
